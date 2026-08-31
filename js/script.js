@@ -62,6 +62,59 @@
     });
   }
 
+  /* Mode Moustache: purely cosmetic whimsy, sprinkles mustaches onto headings */
+  var moustacheToggle = document.getElementById('moustacheToggle');
+  if (moustacheToggle) {
+    moustacheToggle.addEventListener('click', function(){
+      var on = document.body.classList.toggle('moustache-mode');
+      moustacheToggle.textContent = on ? '🪒 Mode Rasé' : '🥸 Mode Moustache';
+    });
+  }
+
+  /* RSVP guilt-trip / cheer note under the attending radios */
+  var attendingRadios = document.querySelectorAll('input[name="attending"]');
+  var guiltNote = document.getElementById('guiltNote');
+  if (attendingRadios.length && guiltNote) {
+    attendingRadios.forEach(function(radio){
+      radio.addEventListener('change', function(){
+        if (radio.value === 'non') {
+          guiltNote.textContent = "😢 Ah non... on pleurera dans notre Bordeaux sans vous. Vous nous manquerez !";
+        } else {
+          guiltNote.textContent = "🎉 Magnifique ! Le vin (et un chapeau assorti) vous attend déjà.";
+        }
+        guiltNote.hidden = false;
+      });
+    });
+  }
+
+  /* Random French phrase generator */
+  var PHRASES = [
+    { fr: "Je suis désolé, je ne parle pas très bien français.", en: "I'm sorry, I don't speak French very well. (Ironically, the most useful phrase here.)" },
+    { fr: "Où sont les toilettes ?", en: "Where is the bathroom? (Priorities.)" },
+    { fr: "L'addition, s'il vous plaît.", en: "Check, please. (You'll need this after the third glass of rosé.)" },
+    { fr: "C'est la vie.", en: "Such is life. (Shrug included at no extra cost.)" },
+    { fr: "J'ai perdu mon béret.", en: "I've lost my beret. (A national emergency.)" },
+    { fr: "Encore du fromage, s'il vous plaît.", en: "More cheese, please. (The only correct answer.)" },
+    { fr: "Votre moustache est magnifique.", en: "Your mustache is magnificent. (Say this to at least one uncle today.)" },
+    { fr: "Je ne comprends rien, mais santé !", en: "I understand nothing, but cheers!" },
+    { fr: "Est-ce qu'il y a une grève aujourd'hui ?", en: "Is there a strike today? (Always a fair question in France.)" },
+    { fr: "Ce vin est excellent, comme d'habitude.", en: "This wine is excellent, as usual." }
+  ];
+  var phraseBtn = document.getElementById('phraseBtn');
+  var phraseOutput = document.getElementById('phraseOutput');
+  var lastPhraseIndex = -1;
+  if (phraseBtn && phraseOutput) {
+    phraseBtn.addEventListener('click', function(){
+      var index;
+      do {
+        index = Math.floor(Math.random() * PHRASES.length);
+      } while (index === lastPhraseIndex && PHRASES.length > 1);
+      lastPhraseIndex = index;
+      var pick = PHRASES[index];
+      phraseOutput.textContent = '« ' + pick.fr + ' » — ' + pick.en;
+    });
+  }
+
   /* RSVP form: front-end only for now.
      To actually collect responses, point this form at a service like
      Formspree, Netlify Forms, or a Google Form, then swap this handler

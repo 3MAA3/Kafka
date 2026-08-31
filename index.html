@@ -15,6 +15,23 @@
 
 <div class="ribbon" aria-hidden="true"></div>
 
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>🥖 3,000 BAGUETTES WILL BE HARMED IN THE MAKING OF THIS WEDDING</span>
+    <span>🧀 CHEESE COURSE COUNT: CLASSIFIED</span>
+    <span>🍷 WINE-TO-GUEST RATIO: GENEROUS</span>
+    <span>🥸 MUSTACHES OPTIONAL, BUT STRONGLY ENCOURAGED</span>
+    <span>🐌 ESCARGOTS: STILL NOT ON THE MENU, SORRY MAMAN</span>
+    <span>🎻 ACCORDION PLAYER: ON STANDBY</span>
+    <span>🥖 3,000 BAGUETTES WILL BE HARMED IN THE MAKING OF THIS WEDDING</span>
+    <span>🧀 CHEESE COURSE COUNT: CLASSIFIED</span>
+    <span>🍷 WINE-TO-GUEST RATIO: GENEROUS</span>
+    <span>🥸 MUSTACHES OPTIONAL, BUT STRONGLY ENCOURAGED</span>
+    <span>🐌 ESCARGOTS: STILL NOT ON THE MENU, SORRY MAMAN</span>
+    <span>🎻 ACCORDION PLAYER: ON STANDBY</span>
+  </div>
+</div>
+
 <nav class="navbar" id="navbar">
   <a href="#bonjour" class="brand">C&nbsp;&amp;&nbsp;O</a>
   <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
@@ -28,10 +45,20 @@
     <a href="#faq">FAQ</a>
     <a href="#rsvp" class="nav-cta">RSVP</a>
     <button class="lang-toggle" id="langToggle" type="button" title="Basculer en français">🇫🇷 Mode Français</button>
+    <button class="lang-toggle" id="moustacheToggle" type="button" title="Ajouter des moustaches partout">🥸 Mode Moustache</button>
   </div>
 </nav>
 
 <header id="bonjour" class="hero dapple">
+  <div class="doodles" aria-hidden="true">
+    <span class="doodle d1">🥖</span>
+    <span class="doodle d2">🧀</span>
+    <span class="doodle d3">🍷</span>
+    <span class="doodle d4">🥐</span>
+    <span class="doodle d5">🥸</span>
+    <span class="doodle d6">🎻</span>
+  </div>
+  <div class="badge-stamp">Approuvé par<br>le Conseil de<br>la Baguette&nbsp;🥖</div>
   <div class="hero-inner">
     <p class="eyebrow" data-en="Le mariage de" data-fr="Le mariage de">Le mariage de</p>
     <h1 class="hero-title">Camille <span class="amp">&amp;</span> Oliver</h1>
@@ -51,7 +78,7 @@
       <div class="countdown-unit"><span id="cd-mins">00</span><small>minutes</small></div>
       <div class="countdown-unit"><span id="cd-secs">00</span><small>secondes</small></div>
     </div>
-    <p class="countdown-note">En attendant, entraînez-vous à dire « oui ». 🥂</p>
+    <p class="countdown-note">En attendant, entraînez-vous à dire « oui » — et, au cas où, à faire pousser une moustache. 🥂🥸</p>
 
     <a href="#rsvp" class="btn btn-primary">Répondre (RSVP)</a>
   </div>
@@ -61,6 +88,11 @@
 <main>
 
   <section id="bienvenue" class="section welcome">
+    <div class="doodles" aria-hidden="true">
+      <span class="doodle d2" style="top:8%; left:4%;">🐌</span>
+      <span class="doodle d4" style="top:75%; right:6%;">🥸</span>
+      <span class="doodle d6" style="top:15%; right:12%; font-size:2.4rem;">🧢</span>
+    </div>
     <div class="container">
       <p class="kicker">🥐 Bienvenue</p>
       <h2>Bienvenue, Mesdames et Messieurs !</h2>
@@ -71,11 +103,15 @@
         sink a small boat. Leave your stress at home, pack your finest hat, and prepare
         to say <em>santé</em> more times than you thought humanly possible.
       </p>
+      <p class="lead wink">We briefly considered eloping to avoid all this, but then who
+      would eat all the cheese? Also: fair warning, excessive use of the phrase
+      "oh là là" has been reported at every event these two have ever hosted.</p>
       <div class="promise-row">
         <div class="promise"><span>🥐</span>Croissants garantis</div>
         <div class="promise"><span>🍷</span>Vin à volonté <small>(dans la limite du raisonnable)</small></div>
         <div class="promise"><span>🪗</span>Accordéon en option</div>
         <div class="promise"><span>☀️</span>Soleil non garanti, mais on y croit</div>
+        <div class="promise"><span>🥸</span>Moustaches, vraies ou dessinées</div>
       </div>
     </div>
   </section>
@@ -83,6 +119,10 @@
   <div class="stripe-divider" aria-hidden="true"></div>
 
   <section id="histoire" class="section story">
+    <div class="doodles" aria-hidden="true">
+      <span class="doodle d1" style="left:2%;">🥖</span>
+      <span class="doodle d3" style="right:3%;">🥸</span>
+    </div>
     <div class="container">
       <p class="kicker">🎬 Notre Histoire</p>
       <h2>Version Cinématographique</h2>
@@ -120,6 +160,14 @@
           <p>Somewhere between a sunset and a suspiciously well-planned "casual" dinner,
           a question was asked. There was crying. There was also, obviously, wine.</p>
         </article>
+        <article class="act-card act-card-bonus">
+          <div class="act-icon">💻</div>
+          <p class="act-number">Épilogue</p>
+          <h3>Le Site Web</h3>
+          <p>In which two people who can barely operate a French press attempt to
+          build a wedding website, insist on far too many baguette jokes, and — reader
+          — mostly succeed. You are looking at the result.</p>
+        </article>
       </div>
     </div>
   </section>
@@ -133,25 +181,31 @@
 
       <div class="schedule-grid">
         <div class="day-card">
+          <p class="day-emoji">🥐</p>
           <p class="day-label">Vendredi</p>
           <p class="day-date">8 Septembre</p>
           <h3>L'Apéro d'Accueil</h3>
           <p>Come unwind with a glass (or two) of rosé. Think of it as a warm-up lap
-          for the marathon of joy ahead. Comfortable shoes recommended.</p>
+          for the marathon of joy ahead. Comfortable shoes recommended, best "I
+          absolutely did not just get off a ten-hour flight" face optional.</p>
         </div>
         <div class="day-card day-card-featured">
+          <p class="day-emoji">🥂</p>
           <p class="day-label">Samedi</p>
           <p class="day-date">9 Septembre</p>
           <h3>Le Grand Jour</h3>
           <p>The ceremony, the dinner, the dancing, and probably a few tears of joy
-          (and laughter). This is the main event — pace yourself accordingly.</p>
+          (and laughter). Cameras optional, dancing mandatory, mustaches — real or
+          drawn on — enthusiastically celebrated.</p>
         </div>
         <div class="day-card">
+          <p class="day-emoji">☕</p>
           <p class="day-label">Dimanche</p>
           <p class="day-date">10 Septembre</p>
           <h3>Le Brunch de Récupération</h3>
           <p>For the brave souls who survived the party. Coffee is not optional.
-          Neither, frankly, is a pastry or three.</p>
+          Neither, frankly, is a pastry or three, or a long, quiet stare at the sea
+          while you reconsider your life choices from the night before.</p>
         </div>
       </div>
       <p class="fine-print">Exact times and locations for each event will follow in the
@@ -162,6 +216,10 @@
   <div class="stripe-divider" aria-hidden="true"></div>
 
   <section id="lieu" class="section venue">
+    <div class="doodles" aria-hidden="true">
+      <span class="doodle d5" style="top:5%; left:2%; font-size:2.2rem;">🚲</span>
+      <span class="doodle d2" style="top:85%; right:4%;">🥖</span>
+    </div>
     <div class="container">
       <p class="kicker">📍 Le Lieu</p>
       <h2>Comment Nous Trouver</h2>
@@ -184,6 +242,9 @@
             with the formal invitation — please hold off booking until then.</li>
             <li><span>👔</span> Dress code: Chic Riviera. Think linen, not lederhosen.
             Berets optional, but strongly encouraged.</li>
+            <li><span>🥸</span> Local wildlife includes an alarming number of
+            impeccably dressed men with magnificent mustaches. This is entirely
+            normal. Do not be alarmed; feel free to compliment them.</li>
           </ul>
         </div>
         <div class="venue-map">
@@ -236,6 +297,18 @@
           <p>Warm, sunny, and Mediterranean, with the occasional breeze that will
           ruin exactly one (1) hairstyle. Pack sunscreen — it is non négociable.</p>
         </details>
+        <details class="faq-item">
+          <summary>Is there a dress code for mustaches?</summary>
+          <p>Real, drawn-on with eyeliner, or purely metaphorical — all mustaches
+          are welcome on the dance floor. Judging will be informal but enthusiastic.</p>
+        </details>
+      </div>
+
+      <div class="phrase-widget">
+        <p class="phrase-label">🎲 Need a random French phrase to impress your
+        neighbor at dinner?</p>
+        <button id="phraseBtn" class="btn btn-secondary" type="button">Donnez-moi un mot</button>
+        <p id="phraseOutput" class="phrase-output">Cliquez pour découvrir votre phrase du jour !</p>
       </div>
     </div>
   </section>
@@ -261,6 +334,7 @@
             <label class="radio-pill"><input type="radio" name="attending" value="oui" required> Oui, avec plaisir !</label>
             <label class="radio-pill"><input type="radio" name="attending" value="non" required> Non, malheureusement 😢</label>
           </div>
+          <p id="guiltNote" class="guilt-note" hidden></p>
         </div>
 
         <div class="form-row">
@@ -287,7 +361,7 @@
       </form>
 
       <div id="rsvpThanks" class="rsvp-thanks" hidden>
-        <p class="thanks-title">Merci mille fois ! 🥂</p>
+        <p class="thanks-title">Merci mille fois ! <span class="spin-mustache">🥸</span></p>
         <p>Votre réponse a été enregistrée. On se retrouve en France !</p>
       </div>
     </div>
@@ -296,10 +370,16 @@
 </main>
 
 <footer class="site-footer dapple">
+  <div class="doodles" aria-hidden="true">
+    <span class="doodle d1" style="left:8%;">🥖</span>
+    <span class="doodle d4" style="right:8%;">🥸</span>
+    <span class="doodle d6" style="left:48%; top:10%;">🍷</span>
+  </div>
   <p class="footer-script">Fait avec amour, beaucoup de vin, et un peu de fromage.</p>
   <p class="footer-names">Camille &amp; Oliver</p>
   <p class="footer-hashtag">#CamilleEtOliver2027</p>
-  <p class="footer-fine">Questions ? Reach out any time — we'd love to hear from you.</p>
+  <p class="footer-fine">Questions ? Reach out any time — we'd love to hear from you.
+  No baguettes were harmed in the making of this website. Probably.</p>
 </footer>
 
 <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
