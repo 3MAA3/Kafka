@@ -109,18 +109,21 @@ h1,h2,h3{ font-family: var(--serif); color: var(--terracotta-dark); margin: 0 0 
 /* ---------- Doodles (floating whimsy) ---------- */
 .doodles{ position:absolute; inset:0; overflow:hidden; pointer-events:none; z-index:0; }
 .doodle{
-  position:absolute; font-size: 2.6rem; opacity: .16;
-  animation: floaty 7s ease-in-out infinite;
+  position:absolute; font-size: 5rem; opacity: .22;
+  animation: floaty 5.5s ease-in-out infinite;
 }
 .d1{ top:12%; left:6%; }
-.d2{ top:70%; left:9%; font-size: 2rem; animation-delay: .8s; }
+.d2{ top:70%; left:9%; font-size: 3.6rem; animation-delay: .8s; }
 .d3{ top:18%; right:8%; animation-delay: 1.6s; }
-.d4{ top:64%; right:11%; font-size: 2.2rem; animation-delay: .4s; }
-.d5{ top:38%; left:48%; font-size: 3rem; animation-delay: 1.2s; }
-.d6{ top:78%; left:44%; font-size: 1.8rem; animation-delay: 2s; }
+.d4{ top:64%; right:11%; font-size: 4.2rem; animation-delay: .4s; }
+.d5{ top:38%; left:48%; font-size: 6rem; animation-delay: 1.2s; }
+.d6{ top:78%; left:44%; font-size: 3.4rem; animation-delay: 2s; }
 @keyframes floaty{
-  0%,100%{ transform: translateY(0) rotate(-4deg); }
-  50%{ transform: translateY(-16px) rotate(4deg); }
+  0%{ transform: translate(0,0) rotate(-10deg); }
+  25%{ transform: translate(10px,-22px) rotate(4deg); }
+  50%{ transform: translate(-6px,-38px) rotate(10deg); }
+  75%{ transform: translate(-14px,-16px) rotate(-6deg); }
+  100%{ transform: translate(0,0) rotate(-10deg); }
 }
 
 .badge-stamp{
